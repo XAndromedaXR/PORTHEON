@@ -10,7 +10,7 @@
 [![Latest release](https://img.shields.io/github/v/release/XAndromedaXR/PORTHEON?style=for-the-badge&color=111111&label=version)](https://github.com/XAndromedaXR/PORTHEON/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/XAndromedaXR/PORTHEON/total?style=for-the-badge&color=111111)](https://github.com/XAndromedaXR/PORTHEON/releases)
 [![Stars](https://img.shields.io/github/stars/XAndromedaXR/PORTHEON?style=for-the-badge&color=111111)](https://github.com/XAndromedaXR/PORTHEON/stargazers)
-[![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/FEQ752rUz)
+[![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/portheon)
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-1f1f2e?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux%20%2F%20Steam%20Deck-experimental-1f1f2e?style=flat-square)
@@ -18,7 +18,9 @@
 ![Languages](https://img.shields.io/badge/languages-16-1f1f2e?style=flat-square)
 ![Free](https://img.shields.io/badge/price-free-1f1f2e?style=flat-square)
 
-**[⬇️ Download PORTHEON 6.0](https://github.com/XAndromedaXR/PORTHEON/releases/latest)** · **[💬 Discord](https://discord.gg/FEQ752rUz)** · **[🇧🇷 Português](#portugues)**
+<a href="https://discord.gg/portheon"><img src="https://raw.githubusercontent.com/XAndromedaXR/XAndromedaXR/main/botao_discord.png" width="320" alt="Join our Discord: discord.gg/portheon"></a>
+
+**[⬇️ Download PORTHEON](https://github.com/XAndromedaXR/PORTHEON/releases/latest)** · **[💬 Discord](https://discord.gg/portheon)** · **[🇧🇷 Português](#portugues)**
 
 </div>
 
@@ -126,7 +128,7 @@ O **PORTHEON** é um aplicativo para os ports de PC do **EA SPORTS UFC 1, 2, 3, 
 > **Nenhum arquivo dos jogos vem junto.** Você precisa da sua própria cópia de cada jogo.
 > Este projeto não é afiliado nem endossado pela Electronic Arts, pelo UFC, pela THQ, pela Sony Interactive Entertainment, pela Nintendo ou pela Microsoft. Os nomes e as marcas dos jogos são dos seus donos e aparecem só para identificá-los.
 
-**[⬇️ Baixar o PORTHEON 6.0](https://github.com/XAndromedaXR/PORTHEON/releases/latest)** · **[💬 Discord](https://discord.gg/FEQ752rUz)**
+**[⬇️ Baixar o PORTHEON](https://github.com/XAndromedaXR/PORTHEON/releases/latest)** · **[💬 Discord](https://discord.gg/portheon)**
 
 ## 🔥 Novidades da 6.0 — a mega atualização
 
